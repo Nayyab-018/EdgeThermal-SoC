@@ -41,9 +41,9 @@ Under bursty NPU/CPU workloads, heat conducts vertically into the stacked DRAM d
 | :--- | :---: | :---: | :--- |
 | **Model Footprint** | Rule-based | **664 params (2.59 KB)** | Fits inside on-chip PMU SRAM |
 | **50 ms Prediction MAE** | — | **0.7310 °C** | Early thermal spike detection |
-| **C++ Inference Latency** | — | **[Cell 6 µs/step]** | Sub-microsecond real-time control |
-| **Peak Junction Temp** | **[Cell 6 °C]** | **[Cell 6 °C]** | Eliminates 85°C thermal redlining |
-| **Thermal Violations (>85°C)** | **[Cell 6 ms]** | **0 ms** | 100% thermal safety compliance |
+| **C++ Inference Latency** | — | **[0.4026 µs/step]** | Sub-microsecond real-time control |
+| **Peak Junction Temp** | **[85.18 °C]** | **[ 80.99 °C]** | Eliminates 85°C thermal redlining |
+| **Thermal Violations (>85°C)** | **[2,595  ms]** | **0 ms** | 100% thermal safety compliance |
 | **Clock Stability** | Severe 100%↔45% oscillation | **Smooth 4-level P-State scaling** | Eliminates frame-rate stutter |
 
 ![Closed-Loop Thermal Comparison](thermal_comparison.png)
