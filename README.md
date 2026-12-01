@@ -35,7 +35,7 @@ Under bursty NPU/CPU workloads, heat conducts vertically into the stacked DRAM d
 ![Unthrottled Thermal Profile](unthrottled_thermal_profile.png)
 
 #### 2. Closed-Loop C++ Benchmark: Reactive Throttling vs. Proactive TinyML-DVFS
-*(Check your Cell 6 output to verify the exact bracketed figures below)*
+
 
 | Metric | Reactive Baseline (85°C Trip) | Proactive TinyML-DVFS (Ours) | Engineering Impact |
 | :--- | :---: | :---: | :--- |
