@@ -1,8 +1,6 @@
 # 🌡️ EdgeThermal-SoC: Predictive TinyML & Verilog RTL Thermal-Power DVFS Controller for 3D-Stacked DRAM & Mobile SoCs
 
-[![C++17](https://shields.io)](https://isocpp.org)
-[![PyTorch](https://shields.io)](https://pytorch.org)
-[![Verilog RTL](https://shields.io)](http://icarus.com)
+**`C++17 (-O3)`** • **`PyTorch → TinyML (2.59 KB)`** • **`Verilog-2001 RTL (100 MHz)`** • **`3D-Stacked DRAM / SoC`**
 
 An end-to-end **hardware-software co-design** framework that prevents junction thermal violations in high-density mobile SoCs and 3D-stacked DRAM/HBM dies. By combining a **2.59 KB TinyML thermal-horizon predictor** in zero-dependency C++ with a **synthesizable 100 MHz Verilog RTL DVFS arbiter**, the controller anticipates thermal spikes **50 ms early** and smoothly modulates voltage/frequency P-states and JEDEC 2× DRAM refresh rates.
 
